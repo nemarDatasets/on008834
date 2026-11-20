@@ -1,3 +1,7 @@
+2026-11-20: Refreshed stimulus features.
+
+- Replaced 50 envelopes (100 Hz), 50 Chinese wav2vec2 layer-9 arrays (50 Hz), 50 word-level BERT arrays (layers 1-12) and 50 frame-level BERT arrays (50 Hz, layer 12) at their existing paths. Frame-level BERT now uses acoustic word intervals derived from released Pinyin boundaries. Updated feature descriptions and the per-story manifest. No EEG, audio, transcripts, alignment annotations, Mel features or directory paths were changed.
+
 2026-09-17: Release scope update.
 
 - Deferred behavioral comprehension accuracy and technical-validation analyses/results to a future dataset update. Moved the behavior tables and their documentation, the technical-validation status directory, and historical/internal validation reports outside the release; preserved all files privately.

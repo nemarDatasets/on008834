@@ -91,8 +91,8 @@ field was empty even though its physical range was expressed in microvolts. The
 
 Current contents and reproducibility limits
 ------------------------------------------
-This copy contains legacy derivatives; it is not the later repair workflow's
-output. The included EEG preprocessing entry point does not implement bad-segment
+The EEG derivatives retain their existing provenance. The stimulus features
+were updated separately as described below. The included EEG preprocessing entry point does not implement bad-segment
 rejection. Extreme amplitudes remain in some NPZ segments, and per-session ICA
 models, excluded-component lists and convergence records are not included.
 Raw Day-3 labels and derivative labels differ in capitalization; channel matching
@@ -102,10 +102,11 @@ case-sensitive montage and bad-channel matching limitations.
 The release contains 100-Hz envelope, 50-Hz Mel/wav2vec2/time-aligned BERT, and
 12-layer word-level BERT arrays. word2vec_100hz is a status directory without
 arrays; a complete 100-Hz Mel/wav2vec2/BERT feature set is not included.
-The legacy word-level BERT script does not exactly reconstruct every tested
-released array because its terminal overlapping-window rule differs. Complete
-extraction pipelines for the other released features and an end-to-end
-reproducible MFA workflow are not included.
+The envelope, Chinese wav2vec2 layer 9, and both BERT representations were
+regenerated. Frame-level BERT uses acoustic times derived from the released
+Pinyin syllable boundaries and the matching layer-12 word vectors. See
+derivatives/stimulus_features/README.md for feature provenance. The Mel
+derivative and the supplied alignment annotations were not changed.
 
 code/model_downloads/ contains a status README, not pinned model-download
 workflows. The dependency list is incomplete. Internal validation reports are
@@ -116,5 +117,6 @@ are not documented; no unknown acquisition parameters have been inferred.
 
 Publishing and download links
 -----------------------------
-See code/docs/PUBLISHING.md and code/docs/GITHUB_README.md for the GitHub/OpenNeuro release plan. No public URL or DOI has been assigned yet.
+Data and version history: https://openneuro.org/datasets/ds008834
+Companion code: https://github.com/boda-xiao/PKUEEG
 Anonymous participant age and sex match the previously confirmed participant table; no names or initials are included.
