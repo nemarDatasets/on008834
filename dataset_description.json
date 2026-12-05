@@ -21,12 +21,13 @@
   "ReferencesAndLinks": [
     "https://www.gstudios.com.cn/"
   ],
-  "DatasetDOI": "doi:10.18112/openneuro.ds008834.v1.0.4",
+  "DatasetDOI": "10.82901/nemar.on008834",
   "SourceDatasets": [
     {
       "DOI": "doi:10.18112/openneuro.ds008834.v1.0.4",
       "URL": "https://openneuro.org/datasets/ds008834/versions/1.0.4",
       "Version": "1.0.4"
     }
-  ]
+  ],
+  "Version": "1.0.0"
 }
