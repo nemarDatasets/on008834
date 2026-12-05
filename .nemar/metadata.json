@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PKUEEG",
-  "description": "PKUEEG is an anonymized EEG dataset from 25 healthy right-handed native Mandarin speakers recorded during continuous speech perception and eyes-open rest. Each participant completed three sessions covering 50 synthesized Mandarin stories plus a roughly 300-s resting interval per session. The release includes raw BrainVision recordings, preprocessed derivatives (1-40 Hz and 1-8 Hz), and stimulus features and annotations such as envelope, Mel, wav2vec2, BERT, and forced-alignment timing.",
-  "methods_description": "Days 1 and 2 were recorded at 1000 Hz with a NeuroScan SynAmps2 system (62 scalp EEG channels, 2 EOG channels). Day 3 was recorded at 1000 Hz with a Neuracle NeuSen Wireless EEG/ERP system (59 scalp channels, 5 auxiliary channels). Participants listened to Mandarin stories synthesized with the Guagua Audiobook platform. Derivatives were produced at 250 Hz (1-40 Hz) and 128 Hz (1-8 Hz).",
+  "description": "PKUEEG is an anonymized EEG dataset from 25 healthy, right-handed native Mandarin speakers recorded during continuous speech perception and eyes-open rest. Each participant completed three sessions covering 50 synthesized Mandarin stories, with about 300 s of resting EEG per session. The release includes raw BrainVision recordings, filtered EEG derivatives (1-40 Hz and 1-8 Hz), story audio and transcripts, and stimulus features and annotations (envelope, Mel, wav2vec2, BERT, forced-alignment timings).",
+  "methods_description": "Days 1 and 2 were recorded at 1000 Hz with a NeuroScan SynAmps2 system (62 scalp EEG channels and 2 EOG channels). Day 3 was recorded at 1000 Hz with a Neuracle NeuSen Wireless EEG/ERP system (59 scalp EEG channels and 5 auxiliary channels). Participants listened to Mandarin stories synthesized on the Guagua Audiobook platform, split 17/16/17 across the three days. Derivatives were band-pass filtered and resampled to 250 Hz (1-40 Hz) and 128 Hz (1-8 Hz).",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -28,16 +28,16 @@
       "term": "speech perception"
     },
     {
-      "term": "continuous speech"
+      "term": "Mandarin Chinese"
     },
     {
-      "term": "Mandarin"
+      "term": "continuous speech"
     },
     {
       "term": "naturalistic stimuli"
     },
     {
-      "term": "auditory stories"
+      "term": "resting state"
     }
   ],
   "related_identifiers": [
@@ -81,5 +81,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "49e8370ad56fde72bba38e89eb0d63593481ff563bea27dd9b2bde49013e2899"
+  "source_hash": "b527dfcab953c5737a03c5e0f5fb06bc5c58dfb734d9e39d3e5ba0dfa6c6ded6"
 }
