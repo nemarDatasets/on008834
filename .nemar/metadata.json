@@ -1,0 +1,36 @@
+{
+  "version": "2.0",
+  "dataset_id": "on008834",
+  "source": "openneuro",
+  "source_id": "ds008834",
+  "title": "PKUEEG",
+  "authors": {
+    "Boda Xiao": {},
+    "Xiran Xu": {},
+    "Yujie Yan": {},
+    "Songyi Li": {},
+    "Zifeng Zhang": {},
+    "Linze Zheng": {},
+    "Jinghua Liang": {},
+    "Xihong Wu": {},
+    "Heping Cheng": {},
+    "Jing Chen": {}
+  },
+  "license": "CC0",
+  "dataset_type": "raw",
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds008834.v1.0.4",
+      "identifier_type": "DOI",
+      "relation_type": "IsIdenticalTo"
+    }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.7.0",
+  "recording_modality": [
+    "eeg"
+  ],
+  "datatypes": [
+    "eeg"
+  ]
+}
