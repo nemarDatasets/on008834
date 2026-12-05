@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on008834-blue)](https://doi.org/10.82901/nemar.on008834)
+
 PKUEEG directory index (2026-09-17)
 ==================================
 Data acquisition institution: SHRC, PKU.
