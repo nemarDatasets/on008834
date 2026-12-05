@@ -1,12 +1,14 @@
 {
   "version": "2.0",
-  "dataset_id": "on008834",
-  "source": "openneuro",
-  "source_id": "ds008834",
+  "pipeline_stage": "validated",
   "title": "PKUEEG",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Boda Xiao": {},
-    "Xiran Xu": {},
+    "Xiran Xu": {
+      "orcid": "0000-0002-8293-4696"
+    },
     "Yujie Yan": {},
     "Songyi Li": {},
     "Zifeng Zhang": {},
@@ -16,21 +18,68 @@
     "Heping Cheng": {},
     "Jing Chen": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008834.v1.0.4",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008834",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008834",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.7.0",
-  "recording_modality": [
+  "resource_type_general": "Dataset",
+  "modalities": [
     "eeg"
   ],
-  "datatypes": [
-    "eeg"
-  ]
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".TextGrid",
+    ".eeg",
+    ".json",
+    ".mat",
+    ".md",
+    ".mp3",
+    ".npy",
+    ".npz",
+    ".py",
+    ".tsv",
+    ".txt",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "PKUEEG is an anonymized EEG dataset from 25 healthy right-handed native Mandarin speakers recorded during continuous speech perception and eyes-open rest. Each participant completed three sessions covering 50 synthesized Mandarin stories, plus a roughly 300-s resting interval per session. The release includes raw BrainVision recordings, preprocessed derivatives (1-40 Hz and 1-8 Hz), and story-level stimulus features and annotations (envelope, Mel, wav2vec2, BERT, forced-alignment timings).",
+  "methods_description": "Days 1 and 2 were recorded at 1000 Hz with a NeuroScan SynAmps2 system (62 scalp EEG and 2 EOG channels). Day 3 was recorded at 1000 Hz with a Neuracle NeuSen Wireless EEG/ERP system (59 scalp EEG and 5 auxiliary channels). Participants listened to Mandarin stories synthesized with the Guagua Audiobook platform (female and male presets). Derivatives were produced at 250 Hz (1-40 Hz) and 128 Hz (1-8 Hz), with stimulus features including a 100-Hz envelope, 50-Hz Mel, wav2vec2 and BERT representations, and MFA alignments.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "speech perception"
+    },
+    {
+      "term": "Mandarin Chinese"
+    },
+    {
+      "term": "naturalistic stories"
+    },
+    {
+      "term": "auditory comprehension"
+    },
+    {
+      "term": "resting state"
+    }
+  ],
+  "source_hash": "49e8370ad56fde72bba38e89eb0d63593481ff563bea27dd9b2bde49013e2899"
 }

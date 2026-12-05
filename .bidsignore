@@ -4,3 +4,4 @@ stimuli/stimuli.tsv
 stimuli/stimuli.json
 stimuli/README
 stimuli/transcripts/**
+.nemar/
